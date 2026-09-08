@@ -10,9 +10,10 @@ Jetzt aber zum actionreicheren Teil. Ich bin sodann 4 Stunden mit Bus für 6€ 
 
 Auf einer Reise wie dieser gibt es keine Isolation, jeden Tag werden neue Beziehungen geknüpft und Freundschaften geschlossen. 
 
+![](P26.jpg)
+
 Weiter ging es ins Naltar Valley, wo nach ca. 1,5 Stunden leider die Straße durch einen Fluss blockiert war. Dann zurück ins Hunzatal, meinem Reiseziel. Ich hatte das Glück ein Hotelzimmer mit Blick auf die Berge zu erhalten. Ein Traum fuer jeden Bergsteiger. Dann bin ich zum Baltura Gletscher auf ca. 3300m Höhe. Am darauf folgenden Tag haben wir es bis zum Hopper Gletscher geschafft, das Gletscherwasser ist ein Traum. Dort werden übrigens viele Kristalle aus dem lokalen Bergbau verkauft. Genau so wie es überall getrocknete Früchte von lokalen Bauern gibt. 
 
 Die Rückfahrt ca. 16 Stunden am Motorrad, aufgeteilt in 2 Tage. Über die gleiche Strecke zurück. Dann Motorrad zurück und ab ins Flugzeug nach Lahore. Der Inlandsflug war die intelligenteste Entscheidung, ds wesentlich schneller und komfortabler als Bus.
 
 In Lahore empfiehlt sich eine Autofahrt entlang der Ring Road und nach DHA. Dort ist es am schönsten. Das Lahore Museum ist sehr schön.  
-
