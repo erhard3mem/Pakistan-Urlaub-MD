@@ -1,19 +1,22 @@
 # Pakistan Urlaub 2026
+Ich habe mich entschlossen, einer Einladung zu folgen und in Pakistan Urlaub zu machen. Die 14-tägige Reise habe ich drei Monate lang geplant. Über den Reisevideoblog von Karl Rock und die Friedrich-Ebert-Stiftung bin ich zu meiner Connection gekommen.
 
-Ich habe mich entschlossen, einer Einladung in Pakistan Urlaub zu machen, zu folgen. Die 14-taegige Reise habe ich 3 Monate geplant. Über den Reisevideoblog von Karl Rock und die Friedrich-Ebert-Stiftung bin ich zu meiner Connection gekommen. 
+Abflug in Wien, Zwischenstopp am wunderschönen Flughafen in Doha, Ziel Lahore. Insgesamt hatte ich ca. 15 kg Reisegepäck dabei, darunter meinen 46-Liter-Wanderrucksack, den ich schon in Nicaragua dabeihatte und der die letzten 15 Jahre gut überstanden hat. This is why quality matters. Die Internetverbindung mit der eSIM von Saily hat auf Anhieb geklappt, ist aber langsamer und teurer als eine normale SIM-Karte (z. B. von Jazz). Eine Taxifahrt in Lahore kostet je nach Taxi zwischen 2 und 15 €.
 
-Abflug in Wien, Zwischenstopp am wunderschönen Flughafen in Doha mit dem Ziel Lahore. Insgesamt waren es ca. 15 kg Reisegepäck, ein Teil davon mein 46 Liter Wanderrucksack, den ich bereits in Nicaragua mit hatte und der die letzten 15 Jahre gut überstanden hatte. This is why quality matters. Die Internetverbindung mit der Esim von Saily hat auf Anhieb geklappt, ist aber langsamer und teuerer als eine normale SIM (bspw. von Jazz). Die Taxifahrten in Lahore kosten je nach Taxi von 2€ - 15€. 
+Lahore ist eine magische Stadt. Am Sonntag ist der Straßenverkehr zum Aushalten, sonst eher chaotisch. Zu besichtigen gibt es genug, ich empfehle eine Online-Recherche. Die Badshahi-Moschee zum Beispiel ist wunderbar, und die ganze Altstadt ist sehenswert.
 
-Lahore ist eine magische Stadt. Am Sonntag ist der Straßenverkehr zum Aushalten, ansonsten eher chaotisch. Zu besichtigen gibt es genug. Ich empfehle eine Recherche online. Die Badshahi-Moschee zB ist wunderbar. Die ganze Altstadt gibt es zu besichtigen.
+Jetzt aber zum actionreicheren Teil. Ich bin mit dem Bus für 6 € in vier Stunden in die Hauptstadt Islamabad gefahren. Ich empfehle aber, einen Flug für 30 € zu nehmen, denn so erspart man sich vier Stunden Busfahrt. Dann habe ich mir mein Motorrad, eine Suzuki GS150, für ca. 27 € pro Tag bei Pakistan-Bikers ausgeborgt. Das ist teuer, dafür war das Bike nagelneu. Und meine weitere Reise hatte es in sich. Yousaf hat mir den Tipp gegeben, für 300 km sieben Stunden Fahrzeit einzuplanen.
 
-Jetzt aber zum actionreicheren Teil. Ich bin sodann 4 Stunden mit Bus für 6€ in die Hauptstadt Islamabad gefahren, ich empfehle aber eine Flug für 30€ zu nehmen, da erspart man sich 4 Stunden im Bus sitzen; habe mir mein Motorrad, eine Suzuki GS150 für ca. 27€ pro Tag von Pakistan-Bikers ausgeborgt. Der Preis ist teuer, dafür war das Bike nagelneu. Und meine weitere Reise hat es in sich. Yousaf hat mir den Tipp gegeben mit 7 Stunden fuer 300km Fahrzeit einzuplanen. Die Fahrt von Rawalpindi nach Islamabad hat 40 Minuten gedauert und ist extrem chaotisch. Außerdem fährt man in Pakistan links, was zusätzlich eine Umstellung ist, die Zeit bedarf. Auch die Gangschaltung beim Motorrad ist links und genau umgedreht. Nach zwei Nächten in Islamabad bin ich dann der Premiumversion von Calimoto sei dank auf einer kurvenreichen Talstraße durch Regen bis ca. nach Balakot auf der N-35 und N-15 gefahren und habe in einem kleinen Hotel übernachtet, mich regeneriert und am nächsten Morgen weiter nach Gilgit gefahren. Wichtig ist eine Powerbank, ansonsten kann es sein, dass man kurz vor seinem Ziel ohne Akku dasteht, und wer abhängig vom Navi ist, würde dann blöd schauen.
+Die Fahrt von Rawalpindi nach Islamabad hat 40 Minuten gedauert und war extrem chaotisch. Außerdem fährt man in Pakistan links, was zusätzlich eine Umstellung ist, die Zeit braucht. Auch die Gangschaltung am Motorrad ist links und genau umgekehrt.
 
-Auf einer Reise wie dieser gibt es keine Isolation, jeden Tag werden neue Beziehungen geknüpft und Freundschaften geschlossen. 
+Nach zwei Nächten in Islamabad bin ich dank der Premiumversion von Calimoto auf einer kurvenreichen Talstraße über die N-35 und N-15 durch den Regen bis ungefähr Balakot gefahren. Dort habe ich in einem kleinen Hotel übernachtet und mich erholt, am nächsten Morgen bin ich weiter nach Gilgit gefahren. Wichtig ist eine Powerbank, sonst steht man womöglich kurz vor dem Ziel ohne Akku da. Und wer vom Navi abhängig ist, schaut dann blöd.
+
+Auf einer Reise wie dieser gibt es keine Isolation. Jeden Tag knüpft man neue Beziehungen und schließt Freundschaften.
+
+Weiter ging es ins Naltar Valley, wo nach ca. 1,5 Stunden leider ein Fluss die Straße blockierte. Also zurück ins Hunzatal, mein Reiseziel. Ich hatte das Glück, ein Hotelzimmer mit Blick auf die Berge zu bekommen, ein Traum für jeden Bergsteiger. Dann bin ich zum Batura-Gletscher auf ca. 3.300 m Höhe gewandert. Am darauffolgenden Tag haben wir es bis zum Hopper-Gletscher geschafft. Das Gletscherwasser war ein Traum. Dort werden übrigens viele Kristalle aus dem lokalen Bergbau verkauft, genauso wie überall getrocknete Früchte von lokalen Bauern.
+
+Die Rückfahrt dauerte ca. 16 Stunden auf dem Motorrad, aufgeteilt auf zwei Tage, über dieselbe Strecke. Dann Motorrad zurück und ab ins Flugzeug nach Lahore. Der Inlandsflug war die klügste Entscheidung, weil er wesentlich schneller und komfortabler war als der Bus.
+
+In Lahore empfiehlt sich eine Autofahrt entlang der Ring Road und nach DHA, dort ist es am schönsten. Auch das Lahore Museum ist sehenswert.
 
 ![](P26.jpg)
-
-Weiter ging es ins Naltar Valley, wo nach ca. 1,5 Stunden leider die Straße durch einen Fluss blockiert war. Dann zurück ins Hunzatal, meinem Reiseziel. Ich hatte das Glück ein Hotelzimmer mit Blick auf die Berge zu erhalten. Ein Traum fuer jeden Bergsteiger. Dann bin ich zum Baltura Gletscher auf ca. 3300m Höhe. Am darauf folgenden Tag haben wir es bis zum Hopper Gletscher geschafft, das Gletscherwasser ist ein Traum. Dort werden übrigens viele Kristalle aus dem lokalen Bergbau verkauft. Genau so wie es überall getrocknete Früchte von lokalen Bauern gibt. 
-
-Die Rückfahrt ca. 16 Stunden am Motorrad, aufgeteilt in 2 Tage. Über die gleiche Strecke zurück. Dann Motorrad zurück und ab ins Flugzeug nach Lahore. Der Inlandsflug war die intelligenteste Entscheidung, ds wesentlich schneller und komfortabler als Bus.
-
-In Lahore empfiehlt sich eine Autofahrt entlang der Ring Road und nach DHA. Dort ist es am schönsten. Das Lahore Museum ist sehr schön.  
